@@ -115,7 +115,7 @@ pytest -q
 
 ## Need this set up for your business?
 
-**[AI Xperts Hub](https://aixpertshub.com)** builds custom AI automation, AI agents and chatbots for companies worldwide. We can install this for you, connect it to your CRM, tune the scoring to your sales process, and host it.
+**[AI Xperts Hub](https://aixpertshub.com)** is a video production studio for brands and agencies (AI video ads, motion graphics, product films and editing) with an AI automation team that builds systems like this one. We can install this for you, connect it to your CRM, tune the scoring to your sales process, and host it.
 
 **[Get in touch at aixpertshub.com](https://aixpertshub.com)**
 
